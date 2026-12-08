@@ -1,0 +1,5 @@
+Tier,Customers,Average_Upsell_Score,Current_Revenue,Expected_Incremental_Revenue
+Base,0.0,0.0,0.0,0.0
+Growth,79.0,75.69610126582279,11698470.0,175477.05
+Premium,338.0,77.81920931952662,141622631.0,2124339.465
+Elite,38.0,78.3339802631579,22431650.0,336474.75
